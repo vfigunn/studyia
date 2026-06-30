@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Sora", sans-serif;
+  --font-mono: "Fira Code", monospace;
+
+  /* StudyIA Primary Colors mapped to tailwind indigo */
+  --color-indigo-400: #7C3AED; /* Purple */
+  --color-indigo-500: #2563EB; /* Blue */
+  --color-indigo-600: #5A45FF; /* Main Brand Purple-Blue */
+  --color-indigo-700: #4B38D1; /* Hover state for Main Brand */
+  --color-indigo-900: #081333; /* Dark Navy */
+  
+  /* StudyIA Secondary Colors */
+  --color-emerald-500: #10B981;
+  --color-amber-500: #F59E0B;
+  --color-pink-500: #EC4899;
+  --color-cyan-500: #06B6D4;
+
+  /* StudyIA Neutrals mapped to standard tailwind gray/slate for global application */
+  --color-slate-50: #F8FAFC;
+  --color-slate-100: #EEF2F7;
+  --color-slate-200: #CBD5E1;
+  --color-slate-500: #64748B;
+  --color-slate-800: #0F172A;
+  --color-slate-900: #081333;
+
+  --color-gray-50: #F8FAFC;
+  --color-gray-100: #EEF2F7;
+  --color-gray-200: #CBD5E1;
+  --color-gray-300: #94a3b8;
+  --color-gray-400: #94a3b8;
+  --color-gray-500: #64748B;
+  --color-gray-600: #475569;
+  --color-gray-700: #334155;
+  --color-gray-800: #0F172A;
+  --color-gray-900: #081333;
+}
+
+/* Custom fade animations and soft scrollbar styles */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.5);
+}
+
+.course-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+/* 3D Card Flip Utilities */
+.perspective {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+

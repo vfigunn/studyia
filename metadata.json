@@ -1,0 +1,8 @@
+{
+  "name": "EduNotebook IA",
+  "description": "Una plataforma inteligente de cuadernos de estudio que genera planes detallados, contenido, flashcards y cuestionarios personalizados usando Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
